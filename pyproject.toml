@@ -1,0 +1,48 @@
+[project]
+name = "flowfast"
+version = "0.3.0"
+description = "Google Flow (Nano Banana images, Veo/Omni video, free 1080p upscale) over plain HTTP: CLI, daemon, MCP server. A fast companion to gflow-cli."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "JvanLeeuwen4" }]
+requires-python = ">=3.11"
+keywords = ["google-flow", "veo", "nano-banana", "gemini", "image-generation",
+            "video-generation", "upscale", "mcp", "cli", "gflow-cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "httpx>=0.27",
+    "playwright>=1.50",   # only to mint reCAPTCHA tokens in a hidden Chrome
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pydantic>=2",
+    "mcp>=2.0,<3",
+]
+
+[project.urls]
+Homepage = "https://github.com/JvanLeeuwen4/flowfast"
+Issues = "https://github.com/JvanLeeuwen4/flowfast/issues"
+"Built on" = "https://github.com/ffroliva/gflow-cli"
+
+[project.scripts]
+flowfast = "flowfast.__main__:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["flowfast"]

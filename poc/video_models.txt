@@ -1,0 +1,220 @@
+# Flow video model catalog (HTrJv), captured 2026-11-13. cost = credits per clip per paygate tier (- = not offered)
+macaron_cookie_t2v_4s                          Omni 1.2 Flash                       4s 16:9,9:16  12/12/12   
+macaron_cookie_t2v_6s                          Omni 1.2 Flash                       6s 16:9,9:16  18/18/18   
+macaron_cookie_t2v_8s                          Omni 1.2 Flash                       8s 16:9,9:16  24/24/24   
+macaron_cookie_t2v_10s                         Omni 1.2 Flash                      10s 16:9,9:16  30/30/30   
+macaron_cookie_t2v_15s                         Omni 1.2 Flash                      15s 16:9,9:16  -/60/60    
+macaron_cookie_t2v_3s                          Omni 1.2 Flash                       3s 16:9,9:16  9/9/9      
+macaron_cookie_t2v_5s                          Omni 1.2 Flash                       5s 16:9,9:16  15/15/15   
+macaron_cookie_t2v_7s                          Omni 1.2 Flash                       7s 16:9,9:16  21/21/21   
+macaron_cookie_t2v_9s                          Omni 1.2 Flash                       9s 16:9,9:16  27/27/27   
+macaron_cookie_t2v_11s                         Omni 1.2 Flash                      11s 16:9,9:16  -/36/36    
+macaron_cookie_t2v_12s                         Omni 1.2 Flash                      12s 16:9,9:16  -/42/42    
+macaron_cookie_t2v_13s                         Omni 1.2 Flash                      13s 16:9,9:16  -/48/48    
+macaron_cookie_t2v_14s                         Omni 1.2 Flash                      14s 16:9,9:16  -/54/54    
+macaron_cookie_i2v_4s                          Omni 1.2 Flash                       4s 16:9,9:16  12/12/12   
+macaron_cookie_i2v_6s                          Omni 1.2 Flash                       6s 16:9,9:16  18/18/18   
+macaron_cookie_i2v_8s                          Omni 1.2 Flash                       8s 16:9,9:16  24/24/24   
+macaron_cookie_i2v_10s                         Omni 1.2 Flash                      10s 16:9,9:16  30/30/30   
+macaron_cookie_i2v_15s                         Omni 1.2 Flash                      15s 16:9,9:16  -/60/60    
+macaron_cookie_i2v_3s                          Omni 1.2 Flash                       3s 16:9,9:16  9/9/9      
+macaron_cookie_i2v_5s                          Omni 1.2 Flash                       5s 16:9,9:16  15/15/15   
+macaron_cookie_i2v_7s                          Omni 1.2 Flash                       7s 16:9,9:16  21/21/21   
+macaron_cookie_i2v_9s                          Omni 1.2 Flash                       9s 16:9,9:16  27/27/27   
+macaron_cookie_i2v_11s                         Omni 1.2 Flash                      11s 16:9,9:16  -/36/36    
+macaron_cookie_i2v_12s                         Omni 1.2 Flash                      12s 16:9,9:16  -/42/42    
+macaron_cookie_i2v_13s                         Omni 1.2 Flash                      13s 16:9,9:16  -/48/48    
+macaron_cookie_i2v_14s                         Omni 1.2 Flash                      14s 16:9,9:16  -/54/54    
+macaron_cookie_i2v_fl_4s                       Omni 1.2 Flash                       4s 16:9,9:16  12/12/12   
+macaron_cookie_i2v_fl_6s                       Omni 1.2 Flash                       6s 16:9,9:16  18/18/18   
+macaron_cookie_i2v_fl_8s                       Omni 1.2 Flash                       8s 16:9,9:16  24/24/24   
+macaron_cookie_i2v_fl_10s                      Omni 1.2 Flash                      10s 16:9,9:16  30/30/30   
+macaron_cookie_i2v_fl_3s                       Omni 1.2 Flash                       3s 16:9,9:16  9/9/9      
+macaron_cookie_i2v_fl_5s                       Omni 1.2 Flash                       5s 16:9,9:16  15/15/15   
+macaron_cookie_i2v_fl_7s                       Omni 1.2 Flash                       7s 16:9,9:16  21/21/21   
+macaron_cookie_i2v_fl_9s                       Omni 1.2 Flash                       9s 16:9,9:16  27/27/27   
+macaron_cookie_r2v_4s                          Omni 1.2 Flash                       4s 16:9,9:16  12/12/12   
+macaron_cookie_r2v_6s                          Omni 1.2 Flash                       6s 16:9,9:16  18/18/18   
+macaron_cookie_r2v_8s                          Omni 1.2 Flash                       8s 16:9,9:16  24/24/24   
+macaron_cookie_r2v_10s                         Omni 1.2 Flash                      10s 16:9,9:16  30/30/30   
+macaron_cookie_r2v_15s                         Omni 1.2 Flash                      15s 16:9,9:16  -/60/60    
+macaron_cookie_r2v_3s                          Omni 1.2 Flash                       3s 16:9,9:16  9/9/9      
+macaron_cookie_r2v_5s                          Omni 1.2 Flash                       5s 16:9,9:16  15/15/15   
+macaron_cookie_r2v_7s                          Omni 1.2 Flash                       7s 16:9,9:16  21/21/21   
+macaron_cookie_r2v_9s                          Omni 1.2 Flash                       9s 16:9,9:16  27/27/27   
+macaron_cookie_r2v_11s                         Omni 1.2 Flash                      11s 16:9,9:16  -/36/36    
+macaron_cookie_r2v_12s                         Omni 1.2 Flash                      12s 16:9,9:16  -/42/42    
+macaron_cookie_r2v_13s                         Omni 1.2 Flash                      13s 16:9,9:16  -/48/48    
+macaron_cookie_r2v_14s                         Omni 1.2 Flash                      14s 16:9,9:16  -/54/54    
+macaron_cookie_t2v_4s_360p                     Omni 1.2 Flash                       4s 16:9,9:16  4/4/4      
+macaron_cookie_t2v_6s_360p                     Omni 1.2 Flash                       6s 16:9,9:16  6/6/6      
+macaron_cookie_t2v_8s_360p                     Omni 1.2 Flash                       8s 16:9,9:16  8/8/8      
+macaron_cookie_t2v_10s_360p                    Omni 1.2 Flash                      10s 16:9,9:16  10/10/10   
+macaron_cookie_t2v_15s_360p                    Omni 1.2 Flash                      15s 16:9,9:16  -/20/20    
+macaron_cookie_t2v_3s_360p                     Omni 1.2 Flash                       3s 16:9,9:16  3/3/3      
+macaron_cookie_t2v_5s_360p                     Omni 1.2 Flash                       5s 16:9,9:16  5/5/5      
+macaron_cookie_t2v_7s_360p                     Omni 1.2 Flash                       7s 16:9,9:16  7/7/7      
+macaron_cookie_t2v_9s_360p                     Omni 1.2 Flash                       9s 16:9,9:16  9/9/9      
+macaron_cookie_t2v_11s_360p                    Omni 1.2 Flash                      11s 16:9,9:16  -/12/12    
+macaron_cookie_t2v_12s_360p                    Omni 1.2 Flash                      12s 16:9,9:16  -/14/14    
+macaron_cookie_t2v_13s_360p                    Omni 1.2 Flash                      13s 16:9,9:16  -/16/16    
+macaron_cookie_t2v_14s_360p                    Omni 1.2 Flash                      14s 16:9,9:16  -/18/18    
+macaron_cookie_i2v_4s_360p                     Omni 1.2 Flash                       4s 16:9,9:16  4/4/4      
+macaron_cookie_i2v_6s_360p                     Omni 1.2 Flash                       6s 16:9,9:16  6/6/6      
+macaron_cookie_i2v_8s_360p                     Omni 1.2 Flash                       8s 16:9,9:16  8/8/8      
+macaron_cookie_i2v_10s_360p                    Omni 1.2 Flash                      10s 16:9,9:16  10/10/10   
+macaron_cookie_i2v_15s_360p                    Omni 1.2 Flash                      15s 16:9,9:16  -/20/20    
+macaron_cookie_i2v_3s_360p                     Omni 1.2 Flash                       3s 16:9,9:16  3/3/3      
+macaron_cookie_i2v_5s_360p                     Omni 1.2 Flash                       5s 16:9,9:16  5/5/5      
+macaron_cookie_i2v_7s_360p                     Omni 1.2 Flash                       7s 16:9,9:16  7/7/7      
+macaron_cookie_i2v_9s_360p                     Omni 1.2 Flash                       9s 16:9,9:16  9/9/9      
+macaron_cookie_i2v_11s_360p                    Omni 1.2 Flash                      11s 16:9,9:16  -/12/12    
+macaron_cookie_i2v_12s_360p                    Omni 1.2 Flash                      12s 16:9,9:16  -/14/14    
+macaron_cookie_i2v_13s_360p                    Omni 1.2 Flash                      13s 16:9,9:16  -/16/16    
+macaron_cookie_i2v_14s_360p                    Omni 1.2 Flash                      14s 16:9,9:16  -/18/18    
+macaron_cookie_i2v_fl_4s_360p                  Omni 1.2 Flash                       4s 16:9,9:16  4/4/4      
+macaron_cookie_i2v_fl_6s_360p                  Omni 1.2 Flash                       6s 16:9,9:16  6/6/6      
+macaron_cookie_i2v_fl_8s_360p                  Omni 1.2 Flash                       8s 16:9,9:16  8/8/8      
+macaron_cookie_i2v_fl_10s_360p                 Omni 1.2 Flash                      10s 16:9,9:16  10/10/10   
+macaron_cookie_i2v_fl_3s_360p                  Omni 1.2 Flash                       3s 16:9,9:16  3/3/3      
+macaron_cookie_i2v_fl_5s_360p                  Omni 1.2 Flash                       5s 16:9,9:16  5/5/5      
+macaron_cookie_i2v_fl_7s_360p                  Omni 1.2 Flash                       7s 16:9,9:16  7/7/7      
+macaron_cookie_i2v_fl_9s_360p                  Omni 1.2 Flash                       9s 16:9,9:16  9/9/9      
+macaron_cookie_r2v_4s_360p                     Omni 1.2 Flash                       4s 16:9,9:16  4/4/4      
+macaron_cookie_r2v_6s_360p                     Omni 1.2 Flash                       6s 16:9,9:16  6/6/6      
+macaron_cookie_r2v_8s_360p                     Omni 1.2 Flash                       8s 16:9,9:16  8/8/8      
+macaron_cookie_r2v_10s_360p                    Omni 1.2 Flash                      10s 16:9,9:16  10/10/10   
+macaron_cookie_r2v_15s_360p                    Omni 1.2 Flash                      15s 16:9,9:16  -/20/20    
+macaron_cookie_r2v_3s_360p                     Omni 1.2 Flash                       3s 16:9,9:16  3/3/3      
+macaron_cookie_r2v_5s_360p                     Omni 1.2 Flash                       5s 16:9,9:16  5/5/5      
+macaron_cookie_r2v_7s_360p                     Omni 1.2 Flash                       7s 16:9,9:16  7/7/7      
+macaron_cookie_r2v_9s_360p                     Omni 1.2 Flash                       9s 16:9,9:16  9/9/9      
+macaron_cookie_r2v_11s_360p                    Omni 1.2 Flash                      11s 16:9,9:16  -/12/12    
+macaron_cookie_r2v_12s_360p                    Omni 1.2 Flash                      12s 16:9,9:16  -/14/14    
+macaron_cookie_r2v_13s_360p                    Omni 1.2 Flash                      13s 16:9,9:16  -/16/16    
+macaron_cookie_r2v_14s_360p                    Omni 1.2 Flash                      14s 16:9,9:16  -/18/18    
+macaron_cookie_edit                            Omni 1.2 Flash                        s 16:9,9:16  -/0/0      
+macaron_cookie_edit_entry                      Omni 1.2 Flash                        s 16:9,9:16  0/-/-      
+macaron_cookie_edit_360p                       Omni 1.2 Flash                        s 16:9,9:16  -/0/0      
+macaron_cookie_edit_entry_360p                 Omni 1.2 Flash                        s 16:9,9:16  0/-/-      
+macaron_cookie_extend_4s                       Omni 1.2 Flash                       4s 16:9,9:16  -/12/12    
+macaron_cookie_extend_6s                       Omni 1.2 Flash                       6s 16:9,9:16  -/18/18    
+macaron_cookie_extend_8s                       Omni 1.2 Flash                       8s 16:9,9:16  -/24/24    
+macaron_cookie_extend_10s                      Omni 1.2 Flash                      10s 16:9,9:16  -/30/30    
+macaron_cookie_extend_3s                       Omni 1.2 Flash                       3s 16:9,9:16  -/9/9      
+macaron_cookie_extend_5s                       Omni 1.2 Flash                       5s 16:9,9:16  -/15/15    
+macaron_cookie_extend_7s                       Omni 1.2 Flash                       7s 16:9,9:16  -/21/21    
+macaron_cookie_extend_9s                       Omni 1.2 Flash                       9s 16:9,9:16  -/27/27    
+macaron_cookie_extend_4s_360p                  Omni 1.2 Flash                       4s 16:9,9:16  -/4/4      
+macaron_cookie_extend_6s_360p                  Omni 1.2 Flash                       6s 16:9,9:16  -/6/6      
+macaron_cookie_extend_8s_360p                  Omni 1.2 Flash                       8s 16:9,9:16  -/8/8      
+macaron_cookie_extend_10s_360p                 Omni 1.2 Flash                      10s 16:9,9:16  -/10/10    
+macaron_cookie_extend_3s_360p                  Omni 1.2 Flash                       3s 16:9,9:16  -/3/3      
+macaron_cookie_extend_5s_360p                  Omni 1.2 Flash                       5s 16:9,9:16  -/5/5      
+macaron_cookie_extend_7s_360p                  Omni 1.2 Flash                       7s 16:9,9:16  -/7/7      
+macaron_cookie_extend_9s_360p                  Omni 1.2 Flash                       9s 16:9,9:16  -/9/9      
+abra_t2v_4s                                    Omni 1.1 Flash                       4s 16:9,9:16  7/7/7      2026-12-5
+abra_t2v_6s                                    Omni 1.1 Flash                       6s 16:9,9:16  10/10/10   2026-12-5
+abra_t2v_8s                                    Omni 1.1 Flash                       8s 16:9,9:16  12/12/12   2026-12-5
+abra_t2v_10s                                   Omni 1.1 Flash                      10s 16:9,9:16  15/15/15   2026-12-5
+abra_r2v_4s                                    Omni 1.1 Flash                       4s 16:9,9:16  7/7/7      2026-12-5
+abra_r2v_6s                                    Omni 1.1 Flash                       6s 16:9,9:16  10/10/10   2026-12-5
+abra_r2v_8s                                    Omni 1.1 Flash                       8s 16:9,9:16  12/12/12   2026-12-5
+abra_r2v_10s                                   Omni 1.1 Flash                      10s 16:9,9:16  15/15/15   2026-12-5
+abra_edit                                      Omni 1.1 Flash                        s 16:9,9:16  20/20/20   2026-12-5
+abra_i2v_4s                                    Omni 1.1 Flash                       4s 16:9,9:16  7/7/7      2026-12-5
+abra_i2v_6s                                    Omni 1.1 Flash                       6s 16:9,9:16  10/10/10   2026-12-5
+abra_i2v_8s                                    Omni 1.1 Flash                       8s 16:9,9:16  12/12/12   2026-12-5
+abra_i2v_10s                                   Omni 1.1 Flash                      10s 16:9,9:16  15/15/15   2026-12-5
+omni_flash_i2v_4s_first_last                   Omni 1.1 Flash                       4s 16:9,9:16  7/7/7      2026-12-5
+omni_flash_i2v_6s_first_last                   Omni 1.1 Flash                       6s 16:9,9:16  10/10/10   2026-12-5
+omni_flash_i2v_8s_first_last                   Omni 1.1 Flash                       8s 16:9,9:16  12/12/12   2026-12-5
+omni_flash_i2v_10s_first_last                  Omni 1.1 Flash                      10s 16:9,9:16  15/15/15   2026-12-5
+abra_t2v_4s_360p                               Omni 1.1 Flash                       4s 16:9,9:16  4/4/4      2026-12-5
+abra_t2v_6s_360p                               Omni 1.1 Flash                       6s 16:9,9:16  5/5/5      2026-12-5
+abra_t2v_8s_360p                               Omni 1.1 Flash                       8s 16:9,9:16  6/6/6      2026-12-5
+abra_t2v_10s_360p                              Omni 1.1 Flash                      10s 16:9,9:16  7/7/7      2026-12-5
+abra_r2v_4s_360p                               Omni 1.1 Flash                       4s 16:9,9:16  4/4/4      2026-12-5
+abra_r2v_6s_360p                               Omni 1.1 Flash                       6s 16:9,9:16  5/5/5      2026-12-5
+abra_r2v_8s_360p                               Omni 1.1 Flash                       8s 16:9,9:16  6/6/6      2026-12-5
+abra_r2v_10s_360p                              Omni 1.1 Flash                      10s 16:9,9:16  7/7/7      2026-12-5
+abra_edit_360p                                 Omni 1.1 Flash                        s 16:9,9:16  10/10/10   2026-12-5
+abra_i2v_4s_360p                               Omni 1.1 Flash                       4s 16:9,9:16  4/4/4      2026-12-5
+abra_i2v_6s_360p                               Omni 1.1 Flash                       6s 16:9,9:16  5/5/5      2026-12-5
+abra_i2v_8s_360p                               Omni 1.1 Flash                       8s 16:9,9:16  6/6/6      2026-12-5
+abra_i2v_10s_360p                              Omni 1.1 Flash                      10s 16:9,9:16  7/7/7      2026-12-5
+omni_flash_i2v_4s_first_last_360p              Omni 1.1 Flash                       4s 16:9,9:16  4/4/4      2026-12-5
+omni_flash_i2v_6s_first_last_360p              Omni 1.1 Flash                       6s 16:9,9:16  5/5/5      2026-12-5
+omni_flash_i2v_8s_first_last_360p              Omni 1.1 Flash                       8s 16:9,9:16  6/6/6      2026-12-5
+omni_flash_i2v_10s_first_last_360p             Omni 1.1 Flash                      10s 16:9,9:16  7/7/7      2026-12-5
+veo_3_1_t2v_lite                               Veo 3.1 - Lite                       8s 16:9,9:16  10/10/5    
+veo_3_1_i2v_lite                               Veo 3.1 - Lite                       8s 16:9,9:16  10/10/5    
+veo_3_1_r2v_lite                               Veo 3.1 - Lite                       8s 16:9,9:16  10/10/5    
+veo_3_1_interpolation_lite                     Veo 3.1 - Lite                       8s 16:9,9:16  10/10/5    
+veo_3_1_extension_lite                         Veo 3.1 - Lite                       8s 16:9,9:16  10/10/5    
+veo_3_1_t2v_lite_4s                            Veo 3.1 - Lite                       4s 16:9,9:16  -/-/5      
+veo_3_1_i2v_s_lite_4s                          Veo 3.1 - Lite                       4s 16:9,9:16  -/-/5      
+veo_3_1_i2v_s_lite_4s_fl                       Veo 3.1 - Lite                       4s 16:9,9:16  -/-/5      
+veo_3_1_t2v_lite_6s                            Veo 3.1 - Lite                       6s 16:9,9:16  -/-/5      
+veo_3_1_i2v_s_lite_6s                          Veo 3.1 - Lite                       6s 16:9,9:16  -/-/5      
+veo_3_1_i2v_s_lite_6s_fl                       Veo 3.1 - Lite                       6s 16:9,9:16  -/-/5      
+veo_3_1_t2v_fast                               Veo 3.1 - Fast                       8s 16:9       20/20/-    2026-12-5
+veo_3_1_t2v_fast_ultra                         Veo 3.1 - Fast                       8s 16:9       -/-/10     2026-12-5
+veo_3_1_t2v_fast_portrait                      Veo 3.1 - Fast                       8s 9:16       20/20/-    2026-12-5
+veo_3_1_t2v_fast_portrait_ultra                Veo 3.1 - Fast                       8s 9:16       -/-/10     2026-12-5
+veo_3_1_r2v_fast_landscape                     Veo 3.1 - Fast                       8s 16:9       20/20/-    2026-12-5
+veo_3_1_r2v_fast_landscape_ultra               Veo 3.1 - Fast                       8s 16:9       -/-/10     2026-12-5
+veo_3_1_r2v_fast_portrait                      Veo 3.1 - Fast                       8s 9:16       20/20/-    2026-12-5
+veo_3_1_r2v_fast_portrait_ultra                Veo 3.1 - Fast                       8s 9:16       -/-/10     2026-12-5
+veo_3_1_i2v_s_fast                             Veo 3.1 - Fast                       8s 16:9       20/20/-    2026-12-5
+veo_3_1_i2v_s_fast_ultra                       Veo 3.1 - Fast                       8s 16:9       -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_portrait                    Veo 3.1 - Fast                       8s 9:16       20/20/-    2026-12-5
+veo_3_1_i2v_s_fast_portrait_ultra              Veo 3.1 - Fast                       8s 9:16       -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_fl                          Veo 3.1 - Fast                       8s 16:9       20/20/-    2026-12-5
+veo_3_1_i2v_s_fast_ultra_fl                    Veo 3.1 - Fast                       8s 16:9       -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_portrait_fl                 Veo 3.1 - Fast                       8s 9:16       20/20/-    2026-12-5
+veo_3_1_i2v_s_fast_portrait_ultra_fl           Veo 3.1 - Fast                       8s 9:16       -/-/10     2026-12-5
+veo_3_1_extend_fast_landscape                  Veo 3.1 - Fast                       8s 16:9       20/20/-    2026-12-5
+veo_3_1_extend_fast_landscape_ultra            Veo 3.1 - Fast                       8s 16:9       -/-/10     2026-12-5
+veo_3_1_extend_fast_portrait                   Veo 3.1 - Fast                       8s 9:16       20/20/-    2026-12-5
+veo_3_1_extend_fast_portrait_ultra             Veo 3.1 - Fast                       8s 9:16       -/-/10     2026-12-5
+veo_3_1_t2v_fast_4s                            Veo 3.1 - Fast                       4s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_4s                          Veo 3.1 - Fast                       4s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_4s_fl                       Veo 3.1 - Fast                       4s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_t2v_fast_6s                            Veo 3.1 - Fast                       6s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_6s                          Veo 3.1 - Fast                       6s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_i2v_s_fast_6s_fl                       Veo 3.1 - Fast                       6s 16:9,9:16  -/-/10     2026-12-5
+veo_3_1_t2v_portrait                           Veo 3.1 - Quality                    8s 9:16       100/100/100 2026-12-5
+veo_3_1_t2v                                    Veo 3.1 - Quality                    8s 16:9       100/100/100 2026-12-5
+veo_3_1_i2v_s_portrait                         Veo 3.1 - Quality                    8s 9:16       100/100/100 2026-12-5
+veo_3_1_i2v_s                                  Veo 3.1 - Quality                    8s 16:9       100/100/100 2026-12-5
+veo_3_1_i2v_s_fl                               Veo 3.1 - Quality                    8s 16:9       100/100/100 2026-12-5
+veo_3_1_i2v_s_portrait_fl                      Veo 3.1 - Quality                    8s 9:16       100/100/100 2026-12-5
+veo_3_1_extend_landscape                       Veo 3.1 - Quality                    8s 16:9       100/100/100 2026-12-5
+veo_3_1_extend_portrait                        Veo 3.1 - Quality                    8s 9:16       100/100/100 2026-12-5
+veo_3_1_t2v_quality_4s                         Veo 3.1 - Quality                    4s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_i2v_s_quality_4s                       Veo 3.1 - Quality                    4s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_i2v_s_quality_4s_fl                    Veo 3.1 - Quality                    4s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_t2v_quality_6s                         Veo 3.1 - Quality                    6s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_i2v_s_quality_6s                       Veo 3.1 - Quality                    6s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_i2v_s_quality_6s_fl                    Veo 3.1 - Quality                    6s 16:9,9:16  -/-/100    2026-12-5
+veo_3_1_t2v_lite_low_priority                  Veo 3.1 - Lite [Lower Priority]      8s 16:9,9:16  -/-/-      
+veo_3_1_i2v_lite_low_priority                  Veo 3.1 - Lite [Lower Priority]      8s 16:9,9:16  -/-/-      
+veo_3_1_r2v_lite_low_priority                  Veo 3.1 - Lite [Lower Priority]      8s 16:9,9:16  -/-/-      
+veo_3_1_interpolation_lite_low_priority        Veo 3.1 - Lite [Lower Priority]      8s 16:9,9:16  -/-/-      
+veo_3_1_extension_lite_low_priority            Veo 3.1 - Lite [Lower Priority]      8s 16:9,9:16  -/-/-      
+veo_3_1_t2v_lite_4s_low_priority               Veo 3.1 - Lite [Lower Priority]      4s 16:9,9:16  -/-/-      
+veo_3_1_i2v_s_lite_4s_low_priority             Veo 3.1 - Lite [Lower Priority]      4s 16:9,9:16  -/-/-      
+veo_3_1_i2v_s_lite_4s_fl_low_priority          Veo 3.1 - Lite [Lower Priority]      4s 16:9,9:16  -/-/-      
+veo_3_1_t2v_lite_6s_low_priority               Veo 3.1 - Lite [Lower Priority]      6s 16:9,9:16  -/-/-      
+veo_3_1_i2v_s_lite_6s_low_priority             Veo 3.1 - Lite [Lower Priority]      6s 16:9,9:16  -/-/-      
+veo_3_1_i2v_s_lite_6s_fl_low_priority          Veo 3.1 - Lite [Lower Priority]      6s 16:9,9:16  -/-/-      
+veo_3_1_upsampler_1080p                        Veo 3.1 - Upsampler 1080P           60s 16:9,9:16  -/0/0      
+omni_upsampler_360p                            Omni - Upsampler 360p               60s 16:9,9:16  -/0/0      
+veo_3_1_upsampler_4k                           Veo 3.1 - Upsampler 4K              60s 16:9,9:16  -/-/50     
+GEM_PIX_2                                      🍌 Nano Banana Pro                     s            0/0/0      
+HARBOR_SEAL                                    🍌 Nano Banana 2 Lite                  s            0/0/0      
+BELUGA                                         🍌 Nano Banana 2.1                     s            0/0/0      
+GEM_PIX_2_UPSAMPLE_2K                          2K                                    s            0/0/0      
+GEM_PIX_2_UPSAMPLE_4K                          4k                                    s            -/-/0      
+gemini_v4s_tts_flow                            Gemini TTS                            s            0/0/0      

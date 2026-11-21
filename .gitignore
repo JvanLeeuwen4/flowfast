@@ -1,0 +1,16 @@
+# generated images / videos and their sidecars
+out/
+bench/out/
+poc/out/
+assets/
+# raw benchmark output (holds account media ids, seeds, credit balances)
+bench/*.json
+# captures and logs (HARs hold session cookies)
+*.har
+poc/har/*.out
+*.log
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/

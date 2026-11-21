@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flowfast": {
+      "command": "flowfast",
+      "args": ["mcp"]
+    }
+  }
+}
