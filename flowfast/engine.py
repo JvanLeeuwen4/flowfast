@@ -143,6 +143,10 @@ def _gflow_home() -> Path:
     return Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local" / "share") / "gflow-cli"
 
 
+def _session_project_file() -> Path:
+    return Path(os.environ.get("GFLOW_CLI_HOME") or _gflow_home()) / "flowfast_session_project"
+
+
 def _gflow_profile() -> tuple[Path, str | None]:
     """Resolve gflow-cli's signed-in Chrome profile and its Chrome channel.
 
@@ -257,7 +261,20 @@ class Engine:
             return project
         async with self._project_lock:
             if self.session_project is None:
-                self.session_project = await self.create_project(self.project_title)
+                pfile = _session_project_file()
+                try:
+                    saved = pfile.read_text(encoding="utf-8").strip()
+                    if saved:
+                        self.session_project = saved
+                except OSError:
+                    pass
+                if self.session_project is None:
+                    self.session_project = await self.create_project(self.project_title)
+                    try:
+                        pfile.parent.mkdir(parents=True, exist_ok=True)
+                        pfile.write_text(self.session_project, encoding="utf-8")
+                    except OSError:
+                        pass
         return self.session_project
 
     async def upload(self, ref: str | Path, *, project: str | None = None) -> tuple[str, str]:
