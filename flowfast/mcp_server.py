@@ -39,7 +39,7 @@ async def generate_image(prompt: str, model: str = "nano2-lite", aspect: str = "
                          count: int = 1, project_id: str | None = None) -> dict:
     """Generate 1-4 images with Google Flow (Nano Banana / Imagen) and save them locally.
 
-    model: nano2-lite | nano2 | nano-pro. aspect: 1:1 | 9:16 | 16:9 | 4:3 | 3:4.
+    model: nano2-lite | nano2 | nano-pro | nano3 (Nano Banana 3, tier 3 only). aspect: 1:1 | 9:16 | 16:9 | 4:3 | 3:4.
     Returns local file paths, signed URLs and per-step timings.
     """
     return await _state["engine"].t2i(prompt, model=model, aspect=aspect, count=count,

@@ -390,6 +390,7 @@ Images:
 | `nano2-lite` | `HARBOR_SEAL` | ~7 s | ~7–9 s | 0 |
 | `nano2` (Nano Banana 2.1) | `BELUGA` | ~17 s | 20–70 s | 0 |
 | `nano-pro` (Nano Banana Pro) | `GEM_PIX_2` | ~18 s | – | 0 |
+| `nano3` (Nano Banana 3) | `BELUGA_THINKING_MED` | ~12 s | – | tier 3 only (0); outputs 2048×2048 at 1:1 |
 
 * gflow-cli's older names `NARWHAL` (nano2) and `IMAGEN_3_5` (Imagen 4) are rejected on flow.google.com with rpc code 5, so Imagen 4 is unavailable.
 * Image sizes: `1:1` 1024×1024 · `16:9` 1376×768 · `9:16` 768×1376 · `4:3` 1200×896 · `3:4` 896×1200.

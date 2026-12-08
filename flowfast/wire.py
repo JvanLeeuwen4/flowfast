@@ -26,6 +26,7 @@ MODELS = {
     "nano2-lite": "HARBOR_SEAL",
     "nano2": "BELUGA",  # Nano Banana 2.1; NARWHAL (labs name) -> rpc code 5 on flow.google.com
     "nano-pro": "GEM_PIX_2",
+    "nano3": "BELUGA_THINKING_MED",  # Nano Banana 3; catalog: tier 3 only (0 credits)
     # imagen4 (IMAGEN_3_5) is not served on flow.google.com: rpc code 5 (NOT_FOUND)
 }
 # Flow's ImageAspectRatio enum, as sent in the generate request (verified by output size).

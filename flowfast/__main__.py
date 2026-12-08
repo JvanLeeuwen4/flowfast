@@ -154,7 +154,7 @@ def main() -> None:
 
     def img_opts(p: argparse.ArgumentParser, model: str) -> None:
         p.add_argument("--model", default=model, choices=sorted(MODELS),
-                       help=f"nano2-lite (fast), nano2 (best for edits), nano-pro (default {model})")
+                       help=f"nano2-lite (fast), nano2 (best for edits), nano-pro, nano3 (Nano Banana 3, tier 3) (default {model})")
         p.add_argument("--aspect", default="1:1", choices=sorted(ASPECTS))
         run_opts(p)
 
