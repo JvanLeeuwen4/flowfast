@@ -10,16 +10,46 @@ Claude Code config (.mcp.json):
 
 from __future__ import annotations
 
+import functools
 import sys
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Awaitable, Callable
 from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import Any
 
 from mcp.server import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
+from mcp.shared.exceptions import MCPError
 
 from flowfast.engine import Engine
 
 _state: dict[str, Engine] = {}
+
+# Google's ErrorInfo reasons -> a hint the model can act on.
+_HINTS = {
+    "PUBLIC_ERROR_MODEL_ACCESS_DENIED": "Google denies this account access to the model "
+    "(not a flowfast bug); try another model.",
+    "PUBLIC_ERROR_UNUSUAL_ACTIVITY": "Google flagged unusual activity on this account and "
+    "is refusing generations; stop sending requests and wait before retrying.",
+}
+
+
+def _reported(fn: Callable[..., Awaitable[Any]]) -> Callable[..., Awaitable[Any]]:
+    """Re-raise failures as ToolError: the MCP SDK hides any other exception's text
+    from the client ("Error executing tool <name>"), which leaves the caller guessing."""
+
+    @functools.wraps(fn)
+    async def wrapper(*args: Any, **kwargs: Any) -> Any:
+        try:
+            return await fn(*args, **kwargs)
+        except (ToolError, MCPError):
+            raise
+        except Exception as exc:
+            msg = f"{type(exc).__name__}: {exc}"
+            hints = [h for reason, h in _HINTS.items() if reason in msg]
+            raise ToolError(" ".join([msg, *hints])) from exc
+
+    return wrapper
 
 
 @asynccontextmanager
@@ -35,6 +65,7 @@ server = MCPServer(name="flowfast", version="0.1.0", lifespan=_lifespan)
 
 
 @server.tool()
+@_reported
 async def generate_image(prompt: str, model: str = "nano2-lite", aspect: str = "1:1",
                          count: int = 1, project_id: str | None = None) -> dict:
     """Generate 1-4 images with Google Flow (Nano Banana / Imagen) and save them locally.
@@ -47,6 +78,7 @@ async def generate_image(prompt: str, model: str = "nano2-lite", aspect: str = "
 
 
 @server.tool()
+@_reported
 async def generate_image_from_references(prompt: str, references: list[str],
                                          model: str = "nano2", aspect: str = "1:1",
                                          count: int = 1, project_id: str | None = None,
@@ -61,6 +93,7 @@ async def generate_image_from_references(prompt: str, references: list[str],
 
 
 @server.tool()
+@_reported
 async def generate_views(assets: list[str], views: list[str] | None = None,
                          model: str = "nano2", aspect: str = "1:1",
                          output_dir: str | None = None, template: str | None = None) -> dict:
@@ -77,6 +110,7 @@ async def generate_views(assets: list[str], views: list[str] | None = None,
 
 
 @server.tool()
+@_reported
 async def generate_video(prompt: str, start_image: str | None = None, model: str = "veo-lite",
                          duration: int | None = None, aspect: str = "16:9",
                          project_id: str | None = None, output_name: str | None = None,
@@ -95,6 +129,7 @@ async def generate_video(prompt: str, start_image: str | None = None, model: str
 
 
 @server.tool()
+@_reported
 async def upscale_video(source: str, scale: str = "1080p", aspect: str | None = None,
                         output_dir: str | None = None, output_name: str | None = None) -> dict:
     """Upscale a video Flow already rendered. 1080p is FREE (0 credits); 4k needs tier 3.
@@ -109,18 +144,21 @@ async def upscale_video(source: str, scale: str = "1080p", aspect: str | None = 
 
 
 @server.tool()
+@_reported
 async def list_video_models() -> dict:
     """Flow's live video model catalog: keys, durations, aspects and credit cost per tier."""
     return {"models": await _state["engine"].models()}
 
 
 @server.tool()
+@_reported
 async def get_credits() -> dict:
     """Current Google Flow credit balance."""
     return {"credits": await _state["engine"].credits()}
 
 
 @server.tool()
+@_reported
 async def create_project(title: str) -> dict:
     """Create a new Flow project and return its id."""
     return {"project_id": await _state["engine"].create_project(title)}
