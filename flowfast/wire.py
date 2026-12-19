@@ -65,6 +65,10 @@ class SignedOut(WireError):
     pass
 
 
+class NoImages(WireError):
+    """Google answered the generate call without any image (filtered or a silent block)."""
+
+
 @dataclass
 class Image:
     media_id: str
@@ -265,7 +269,12 @@ class FlowWire:
         ]
         res = await self.rpc("ogiZ0b", [None, items, 1, ctx, [str(uuid.uuid4()).upper()]],
                              source_path=f"/project/{project}")
-        return _parse_images(res)
+        images = _parse_images(res)
+        if not images:
+            # Google answered without images (filtered, or a silent block): not a success.
+            raise NoImages("ogiZ0b", f"no images in reply (asked {count}): "
+                            f"{json.dumps(res)[:500]}", status=200)
+        return images
 
     # -- video --------------------------------------------------------------------
 

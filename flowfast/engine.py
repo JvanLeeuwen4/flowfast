@@ -25,7 +25,7 @@ from typing import Any
 
 from flowfast.minter import Minter
 from flowfast.wire import (ASPECTS, MODELS, UPSCALE_KEYS, VIDEO_ASPECTS, VIDEO_MODELS, FlowWire,
-                           Image, SignedOut, Video, WireError, mp4_dims)
+                           Image, NoImages, SignedOut, Video, WireError, mp4_dims)
 
 
 _UUID = re.compile(r"[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}")
@@ -103,8 +103,8 @@ async def _retrying(fn, timings: dict[str, float] | None = None):  # noqa: ANN00
         try:
             return await fn()
         except WireError as e:
-            if i == len(_RETRY_DELAYS):
-                raise
+            if i == len(_RETRY_DELAYS) or isinstance(e, NoImages):
+                raise  # an empty reply is Google's answer, not a glitch: don't resend
             if timings is not None:
                 timings["retries"] = timings.get("retries", 0) + 1
             await asyncio.sleep(_RETRY_DELAYS[i] if _flagged(e) else 0.2)
