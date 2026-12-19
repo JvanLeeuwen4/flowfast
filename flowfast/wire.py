@@ -13,6 +13,7 @@ import random
 import re
 import secrets
 import uuid
+from collections.abc import Awaitable, Callable
 from dataclasses import dataclass, field
 from urllib.parse import urlencode
 
@@ -53,6 +54,8 @@ UPSCALE_KEYS = {"1080p": "veo_3_1_upsampler_1080p", "4k": "veo_3_1_upsampler_4k"
 
 _XSSI = ")]}'"
 _URL_RE = re.compile(r"https://flow-content\.google/image/[^\"\\\s]+")
+# Since Dec 2026 some replies carry only a signed lh3 URL instead of flow-content.google.
+_LH3_RE = re.compile(r"https://lh3\.googleusercontent\.com/asb/[^\"\\\s]+")
 
 
 class WireError(RuntimeError):
@@ -149,6 +152,8 @@ class FlowWire:
     timeout: float = 90.0
     _shell: _Shell | None = None
     _reqid: int = field(default_factory=lambda: 1000 + secrets.randbelow(9000))
+    # Set by the engine: GET through the browser's cookie store -> (status, ctype, body).
+    browser_fetch: Callable[[str], Awaitable[tuple[int, str, bytes]]] | None = None
     client: httpx.AsyncClient = field(init=False)
 
     def __post_init__(self) -> None:
@@ -378,10 +383,21 @@ class FlowWire:
         return path
 
     async def download(self, img: Image, path: str) -> str:
-        r = await self.client.get(img.url)
-        r.raise_for_status()
+        url = img.url
+        if _LH3_RE.match(url) and "=" not in url.rsplit("/", 1)[-1]:
+            url += "=s0"  # lh3 otherwise redirects to a 512 px thumbnail; s0 = original size
+        if _LH3_RE.match(img.url):
+            if self.browser_fetch is None:
+                raise WireError("download", "lh3 image URL needs the browser (no browser_fetch)")
+            status, ctype, body = await self.browser_fetch(url)
+        else:
+            r = await self.client.get(url)
+            status, ctype, body = r.status_code, r.headers.get("content-type", ""), r.content
+        if status != 200 or not ctype.startswith("image/"):
+            raise WireError("download", f"HTTP {status}, {ctype or 'no content type'}: {url[:120]}",
+                            status=status)
         with open(path, "wb") as fh:
-            fh.write(r.content)
+            fh.write(body)
         img.path = path
         return path
 
@@ -396,7 +412,7 @@ def _parse_images(res: object) -> list[Image]:
         if not (isinstance(e, list) and e and isinstance(e[0], str)):
             continue
         blob = json.dumps(e)
-        m = _URL_RE.search(blob)
+        m = _URL_RE.search(blob) or _LH3_RE.search(blob)
         if not m:
             continue
         url = m.group(0).encode().decode("unicode_escape")

@@ -215,7 +215,7 @@ class Engine:
                 cookies = await self.minter.cookies()
                 ua = (self.minter.user_agent or "Mozilla/5.0").replace("HeadlessChrome", "Chrome")
                 if self.wire is None:
-                    self.wire = FlowWire(cookies, ua)
+                    self.wire = FlowWire(cookies, ua, browser_fetch=self.minter.fetch)
                 else:
                     self.wire.set_cookies(cookies)
                 self._cookie_ts = time.monotonic()

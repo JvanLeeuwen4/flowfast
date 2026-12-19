@@ -86,6 +86,14 @@ class Minter:
         await self.start()
         return [(c["name"], c["value"]) for c in await self._ctx.cookies(f"{ORIGIN}/")]
 
+    async def fetch(self, url: str) -> tuple[int, str, bytes]:
+        """GET ``url`` with the browser context's full cookie store (all domains, redirects
+        followed); returns (status, content type, body). Not routed, so ``_BLOCK`` does not
+        apply. Needed for lh3 image URLs, which httpx with the flow cookies gets 403 on."""
+        await self.start()
+        r = await self._ctx.request.get(url, headers={"referer": f"{ORIGIN}/"})
+        return r.status, r.headers.get("content-type", ""), await r.body()
+
     async def arm(self, project: str, *, timeout_s: float = 20.0) -> None:
         """Load one project page so ``grecaptcha.enterprise`` is present. Done once."""
         await self.start()
